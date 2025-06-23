@@ -10,7 +10,8 @@ Below is a basic example of a colour override that changes all white text to red
   "replace_with": {
     "color": "#ff0000",
     "shadow_color": "#000000"
-  }
+  },
+  "properties": {}
 }
 ```
 
@@ -26,11 +27,33 @@ The following tests can be specified in the `when` part
 |  Test  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
 | `color` | A hexadecimal colour string, RGB integer list in 0-255 range, [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Colour predicate | `"#ff00ff"` `[255,128,0]` `"red"` `{"type": "eg_text_customiser:sign_dye", "dye": "orange"}` | Can optionally be a list containing multiple definitions of the format |
-| `shadow_color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Can optionally be a list containing multiple definitions of the format |
+| `shadow_color` | A hexadecimal colour string, RGB integer list in 0-255 range, or Colour predicate | `"#ff00ff"` `[255,128,0]` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Note that some colour predicates may never match, more info on the colour predicates page. Can optionally be a list containing multiple definitions of the format |
 | `bold` | Boolean value | `true` | Matches only bold text if true or only non-bold text if false |
 | `italic` | Boolean value | `true` | Matches only italic text if true or only non-italic text if false |
 | `underlined` | Boolean value | `true` | Matches only underlined text if true or only non-underlined text if false |
 | `strikethrough` | Boolean value | `true` | Matches only strikethrough text if true or only non-strikethrough text if false |
 | `obfuscated` | Boolean value | `true` | Matches only obfuscated text if true or only non-obfuscated text if false |
-| `font` | Resource location of a font, or Font predicate | `minecraft:default` `illageralt` | Can optionally be a list containing multiple definitions of the format |
-| `decoration_type` | A decoration type, any of `"none"`, `"underline"`, `"strikethrough"` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matche against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
+| `font` | Resource location of a font, or Font predicate | `"minecraft:default"` `"illageralt"` | Can optionally be a list containing multiple definitions of the format |
+| `decoration_type` | A decoration type, any of `none`, `underline`, `strikethrough` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matches against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
+
+## `replace_with` part
+As you may have guessed already, the `replace_with` part contains the replacement text colours. All replacements are optional, not specifying at least one would be a bit pointless but technically is allowed
+
+### JSON Format
+The following replacements can be specified in the `replace_with` part
+|  Replacement  |  Format  |  Examples  |  Notes  |
+|---|---|---|---|
+| `color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | |
+| `shadow_color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | If the original text had no shadow colour, this is ignored unless `force_enable_shadow` is set in the `properties` part |
+
+
+## `properties` part (optional)
+The `properties` part contains extra properties about a colour override
+
+### JSON Format
+The following properties can be specified in the `properties` part
+|  Replacement  |  Format  |  Default  |  Notes  |
+|---|---|---|---|
+| `auto_generate_shadow` | Boolean value | `false` | If set to true, the shadow colour will be automatically generated based on the replacement colour. If `shadow_color` is set in the `replace_with` part, this is ignored |
+| `auto_shadow_multiplier` | Float value in a 0-1 range | `0.25` | How much to darken the replacement colour by when generating the new shadow colour if `auto_generate_shadow` is enabled |
+| `force_enable_shadow` | Boolean value | `false` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Forces text to have a shadow, regardless of if it had one originally or not. May cause weird results, use with care! |
