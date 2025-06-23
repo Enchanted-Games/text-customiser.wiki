@@ -5,7 +5,7 @@ Below is a basic example of a colour override that changes all white text to red
 ```json
 {
   "when": {
-    "color": ["#ffffff", "white"]
+    "color": "white"
   },
   "replace_with": {
     "color": "#ff0000",
