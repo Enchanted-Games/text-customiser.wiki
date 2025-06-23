@@ -1,4 +1,6 @@
-Colour Override Definition files are in JSON format and read from the `assets/<namespace>/eg_text_customiser/color_overrides/` directory in a resourcepack. The basic example below that changes all white text to red with a black shadow
+Colour Override Definition files are in JSON format and read from the `assets/<namespace>/eg_text_customiser/color_overrides/` directory in a resourcepack. The [namespace](https://minecraft.wiki/w/Resource_location#Namespaces) does not matter, but ideally should be something unique like the name of your resourcepack to avoid conflicts. There is no specific folder structure that has to be followed, meaning you can organise and name files however you like within this directory. Files of course still need to follow Minecraft's restrictions of `a-z 0-9 - _` characters only.
+
+Below is a basic example of a colour override that changes all white text to red with a black shadow:
 
 ```json
 {
