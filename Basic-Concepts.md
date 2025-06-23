@@ -16,4 +16,4 @@ Colour Overrides are the main way you will use this mod. Here's an example of on
 }
 ```
 
-Continue reading on the main colour overrides page
+Continue reading on the main [[colour overrides page|Colour-Override-Definition-Format]]
