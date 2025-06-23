@@ -17,12 +17,12 @@ Below is a basic example of a colour override that changes all white text to red
 
 These files are split into 3 'parts'; `when`, `replace_with`, and `properties`.
 
-## `when` part
+# `when` part
 The `when` part contains 'tests' which will be used to match against pieces of text as they appear in-game. Most tests are simple true or false checks, however some such as `color` or `font` can be more complex
 
 All tests in the `when` part are optional, any omitted tests will always match regardless of what properties the text has. For example, having an empty `when` part will match against _any_ piece of text. And, as seen in the example above, specifying only the `color` property will match text with that specific colour regardless of any other properties it may have
 
-### JSON Format
+## JSON Format
 The following tests can be specified in the `when` part
 |  Test  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
@@ -36,10 +36,10 @@ The following tests can be specified in the `when` part
 | `font` | Resource location of a font, or Font predicate | `"minecraft:default"` `"illageralt"` | Can optionally be a list containing multiple definitions of the format |
 | `decoration_type` | A decoration type, any of `none`, `underline`, `strikethrough` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matches against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
 
-## `replace_with` part
+# `replace_with` part
 As you may have guessed already, the `replace_with` part contains the replacement text colours. All replacements are optional, not specifying at least one would be a bit pointless but technically is allowed
 
-### JSON Format
+## JSON Format
 The following replacements can be specified in the `replace_with` part
 |  Replacement  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
@@ -47,10 +47,10 @@ The following replacements can be specified in the `replace_with` part
 | `shadow_color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | If the original text had no shadow colour, this is ignored unless `force_enable_shadow` is set in the `properties` part |
 
 
-## `properties` part (optional)
+# `properties` part (optional)
 The `properties` part contains extra properties about a colour override
 
-### JSON Format
+## JSON Format
 The following properties can be specified in the `properties` part
 |  Replacement  |  Format  |  Default  |  Notes  |
 |---|---|---|---|
