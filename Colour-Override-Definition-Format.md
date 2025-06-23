@@ -25,7 +25,7 @@ All tests in the `when` part are optional, any omitted tests will always match r
 The following tests can be specified in the `when` part
 |  Test  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
-| `color` | A hexadecimal colour string, RGB integer list in 0-255 range, [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Colour predicate | `"#ff00ff"` `[255,128,0]` `"red"` | Can optionally be a list containing multiple definitions of the format |
+| `color` | A hexadecimal colour string, RGB integer list in 0-255 range, [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Colour predicate | `"#ff00ff"` `[255,128,0]` `"red"` `{"type": "eg_text_customiser:sign_dye", "dye": "orange"}` | Can optionally be a list containing multiple definitions of the format |
 | `shadow_color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Can optionally be a list containing multiple definitions of the format |
 | `bold` | Boolean value | `true` | Matches only bold text if true or only non-bold text if false |
 | `italic` | Boolean value | `true` | Matches only italic text if true or only non-italic text if false |
