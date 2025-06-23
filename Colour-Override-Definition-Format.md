@@ -55,5 +55,5 @@ The following properties can be specified in the `properties` part
 |  Replacement  |  Format  |  Default  |  Notes  |
 |---|---|---|---|
 | `auto_generate_shadow` | Boolean value | `false` | If set to true, the shadow colour will be automatically generated based on the replacement colour. If `shadow_color` is set in the `replace_with` part, this is ignored |
-| `auto_shadow_multiplier` | Float value in a 0-1 range | `0.25` | How much to darken the replacement colour by when generating the new shadow colour if `auto_generate_shadow` is enabled |
+| `auto_shadow_multiplier` | Float value in a 0-1 range | `0.25` | How much to darken the replacement colour by when generating the new shadow colour if `auto_generate_shadow` is enabled. Lower numbers result in darker colours |
 | `force_enable_shadow` | Boolean value | `false` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Forces text to have a shadow, regardless of if it had one originally or not. May cause weird results, use with care! |
