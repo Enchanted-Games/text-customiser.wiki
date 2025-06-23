@@ -23,7 +23,14 @@ All tests in the `when` part are optional, any omitted tests will always match r
 
 ### JSON Format
 The following tests can be specified in the `when` part
-|  Test  |  Notes  |  Format  |  Examples  |
+|  Test  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
-| `color` | Can be a list containing multiple definitions of the following format|A hexadecimal colour string, RGB integer list in 0-255 range, [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Colour Predicate|`"#ff00ff"` `[255,128,0]` `"red"`|
-| `shadow_color` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Can be a list containing multiple definitions of the following format | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` |
+| `color` | A hexadecimal colour string, RGB integer list in 0-255 range, [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Colour predicate | `"#ff00ff"` `[255,128,0]` `"red"` | Can optionally be a list containing multiple definitions of the format |
+| `shadow_color` | A hexadecimal colour string or RGB integer list in 0-255 range | `"#ff00ff"` `[255,128,0]` | **Only available in Minecraft 1.21.5 and up**, will be ignored in older versions! Can optionally be a list containing multiple definitions of the format |
+| `bold` | Boolean value | `true` | Matches only bold text if true or only non-bold text if false |
+| `italic` | Boolean value | `true` | Matches only italic text if true or only non-italic text if false |
+| `underlined` | Boolean value | `true` | Matches only underlined text if true or only non-underlined text if false |
+| `strikethrough` | Boolean value | `true` | Matches only strikethrough text if true or only non-strikethrough text if false |
+| `obfuscated` | Boolean value | `true` | Matches only obfuscated text if true or only non-obfuscated text if false |
+| `font` | Resource location of a font, or Font predicate | `minecraft:default` `illageralt` | Can optionally be a list containing multiple definitions of the format |
+| `decoration_type` | A decoration type, any of `"none"`, `"underline"`, `"strikethrough"` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matche against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
