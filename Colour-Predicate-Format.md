@@ -31,7 +31,9 @@ Performs a simple equality check on a colour
 | `strict_match_named` | Boolean value (defaults to `false`) | `false` | If false, named colours are converted to hex before comparison, effectively this means `"#ffffff"` and `"white"` for example will match the same pieces of text. If true, named colours are not converted before comparison, meaning `"#ffffff"` and `"white"` will _not_ match the same pieces of text |
 
 ## `eg_text_customiser:sign_dye`
-Matches specifically against text on a sign. All fields are optional, any omitted fields will always match
+Matches specifically against text on a sign. All fields are optional, any omitted fields will always match.
+
+This predicate type will never match if used in `shadow_color`. It is technically possible to specify it in `shadow_color`, however this is not recommended and is a bit pointless
 
 ### JSON Format
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
