@@ -1,6 +1,6 @@
 Colour Predicates are used in some tests in the `when` part of a [[Colour Override Definition|Colour-Override-Definition-Format]]. They can be used for more powerful colour checks such as; matching against a range of colours, matching against sign text colours, etc.
 
-Below is an example of the sign_dye colour predicate specified as the `color` test in the `when` part:
+Below is an example of the `eg_text_customiser:sign_dye` colour predicate specified as the `color` test in the `when` part:
 
 ```json
 "color": {
@@ -9,10 +9,9 @@ Below is an example of the sign_dye colour predicate specified as the `color` te
 }
 ```
 
-Colour Predicates are defined with a `type` field, alongside additional properties specified by the predicate type
-
 # JSON Format
-The following tests can be specified in the `when` part
+Colour Predicates are defined with a `type` field, alongside additional fields specified by the predicate type
+
 |  Field  |  Format  |  Examples  |
 |---|---|---|
 | `type` | The resource location of a [[colour predicate type\|Colour-Predicate-Format#colour-predicate-types]] | `"eg_text_customiser:sign_dye"` `"eg_text_customiser:simple"` |
