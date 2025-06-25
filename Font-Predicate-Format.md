@@ -18,7 +18,7 @@ Font Predicates are defined with a `type` field, alongside additional fields spe
 |  Field  |  Format  |  Examples  |
 |---|---|---|
 | `type` | The resource location of a [[font predicate type\|Font-Predicate-Format#font-predicate-types]] | `"eg_text_customiser:regex"` `"eg_text_customiser:simple"` |
-| `<type specific fields>` | Additional fields specified by the [[colour predicate type\|Font-Predicate-Format#font-predicate-types]] |  |
+| `<type specific fields>` | Additional fields specified by the [[font predicate type\|Font-Predicate-Format#font-predicate-types]] |  |
 
 # Font Predicate Types
 Below are all the currently supported font predicate types
@@ -29,4 +29,13 @@ Performs a simple equality check on a font resource location
 ### JSON Format
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
-| `value` | A resource location string | `default` `minecraft:illageralt` |  |
+| `value` | A resource location string | `default` `minecraft:illageralt` | Just like in other places of the game, omitting the namespace will default to `minecraft` |
+
+## `eg_text_customiser:regex`
+Performs a regex test on both the namespace and path of a resource location. If a field is omitted it will always match. For example, omitting the `path` field will match any path
+
+### JSON Format
+|  Additional Fields  |  Format  |  Examples  |  Notes  |
+|---|---|---|---|
+| `namespace` | A regular expression pattern | `.*` `^minecraft$` |  |
+| `path` | A regular expression pattern | `alt` `^default$` |  |
