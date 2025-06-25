@@ -33,7 +33,7 @@ The following tests can be specified in the `when` part
 | `underlined` | Boolean value | `true` | Matches only underlined text if true or only non-underlined text if false |
 | `strikethrough` | Boolean value | `true` | Matches only strikethrough text if true or only non-strikethrough text if false |
 | `obfuscated` | Boolean value | `true` | Matches only obfuscated text if true or only non-obfuscated text if false |
-| `font` | Resource location of a font, or Font predicate | `"minecraft:default"` `"illageralt"` | Can optionally be a list containing multiple definitions of the format |
+| `font` | Resource location of a font, or [[Font predicate\|Font-Predicate-Format]] | `"default"` `"minecraft:illageralt"` | Just like in other places of the game, omitting the namespace will default to `minecraft`. Can optionally be a list containing multiple definitions of the format |
 | `decoration_type` | A decoration type, any of `none`, `underline`, `strikethrough` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matches against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
 
 # `replace_with` part
