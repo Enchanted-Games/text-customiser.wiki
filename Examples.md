@@ -1,6 +1,6 @@
 This page contains some examples that can be used as a base for your own packs
 
-## Colour Override Definitions
+## Colour Override Definition Examples
 
 ### White to red text
 Replaces all white text using the `minecraft:default` font with a red colour. Does not replace the white underline and strikethrough decorations
