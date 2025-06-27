@@ -9,7 +9,7 @@ Colour Override Definitions are the main way you will use this mod, read more on
 See the [[Examples]] page for some quick copy+paste examples to use as a base
 
 ## Debug tools
-To help with finding specific text colours, this mod adds a useful config option that logs the properties of all pieces of text the mod sees to the game output log. It will also say which colour override it was matched to (if any). Note that this is disabled on the next game launch to avoid accidental log spam in the background
+To help with finding specific text colours, this mod adds a config option that logs the properties of all pieces of text the mod sees to the game output log. It will also say which colour override it was matched to (if any). Note that this is disabled on the next game launch to avoid accidental log spam in the background
 
 To enable this:
 - Click the Mods button in the title or pause screen (on fabric make sure Mod Menu is installed)
