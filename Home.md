@@ -5,7 +5,8 @@ Text Customiser is a Minecraft mod that allows you to customise the colour of te
 ## Colour Override Definitions
 Colour Override Definitions are the main way you will use this mod, read more on the main [[Colour Override Definition page|Colour-Override-Definition-Format]]
 
-### Examples
+## Examples
+See the [[Examples]] page for some quick copy+paste examples to use as a base
 
 ## Debug tools
 To help with finding specific text colours, this mod adds a useful config option that logs the properties of all pieces of text the mod sees to the game output log. It will also say which colour override it was matched to (if any). Note that this is disabled on the next game launch to avoid accidental log spam in the background
