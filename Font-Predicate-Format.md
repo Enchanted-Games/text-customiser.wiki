@@ -32,10 +32,19 @@ Performs a simple equality check on a font resource location
 | `value` | A resource location string | `default` `minecraft:illageralt` | Just like in other places of the game, omitting the namespace will default to `minecraft` |
 
 ## `eg_text_customiser:regex`
-Performs a regex test on both the namespace and path of a resource location. If a field is omitted it will always match. For example, omitting the `path` field will match any path
+Performs a regex test on both the namespace and path of a resource location. Additional fields provided by this font predicate type go inside a sub `regex` object (see example below).
+```json
+"type": "eg_text_customiser:regex",
+"regex": {
+    "namespace": "^minecraft$",
+    "path": "alt"
+}
+```
+
+If a field is omitted it will always match. For example, omitting the `path` field will match any path
 
 ### JSON Format
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
-| `namespace` | A regular expression pattern | `.*` `^minecraft$` |  |
-| `path` | A regular expression pattern | `alt` `^default$` |  |
+| `regex.namespace` | A regular expression pattern | `.*` `^minecraft$` |  |
+| `regex.path` | A regular expression pattern | `alt` `^default$` |  |
