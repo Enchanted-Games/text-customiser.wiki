@@ -3,7 +3,7 @@ Colour Override Definition files are in JSON format and read from the `assets/<n
 
 There is no specific folder structure that has to be followed, meaning you can organise and name files however you like within this directory. Files of course still need to follow Minecraft's restrictions of `a-z 0-9 - _` characters only. Vanilla Minecraft will simply ignore these files so you can safely include them in the main version of your pack if you wish.
 
-**Note:** Colour Overrides _do not_ stack, this means once a piece of text has been matched against an override, it will not be matched against any more. To avoid this it is recommended to be as specific as possible and not create an override that matches against all text unconditionally.
+**Note:** Colour Overrides _do not_ stack, this means once a piece of text has been matched against an override, it will not be matched against any more. To avoid conflicts it is recommended to be as specific as possible and not create an override that matches against all text unconditionally.
 
 Below is a basic example of a colour override that changes all white text to red with a black shadow:
 ```json
