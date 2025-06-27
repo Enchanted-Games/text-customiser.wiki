@@ -49,3 +49,48 @@ Makes all pieces of text using the `minecraft:alt` font pink
 }
 ```
 ![Pink alt font](https://github.com/user-attachments/assets/c0edeee3-60ae-4788-ac34-af4efe4ace43)
+
+### Glowing sign text outline
+Makes the white outline of glowing sign text aqua instead of white
+```json
+{
+  "when": {
+    "color": {
+      "type": "eg_text_customiser:sign_dye",
+      "dye": "black",
+      "glowing": true,
+      "is_glowing_outline": true
+    }
+  },
+  "replace_with": {
+    "color": "#00ffff"
+  }
+}
+```
+![glowing sign text outline override](https://github.com/user-attachments/assets/9866eba4-ad4d-4635-b102-146b3087986d)
+
+### Blue bold strikethrough
+Makes strikethrough decorations for any bold, `minecraft` namespaced font blue with an auto generated shadow colour
+```json
+{
+  "when": {
+    "bold": true,
+    "decoration_type": "strikethrough",
+    "font": {
+      "type": "eg_text_customiser:regex",
+      "regex": {
+        "namespace": "^minecraft$"
+      }
+    }
+  },
+  "replace_with": {
+    "color": "#0033ff"
+  },
+  "properties": {
+    "auto_generate_shadow": true,
+    "auto_shadow_multiplier": 0.1
+  }
+}
+```
+
+![image](https://github.com/user-attachments/assets/00e75fa2-142e-4ea6-a23a-b15707dd0279)
