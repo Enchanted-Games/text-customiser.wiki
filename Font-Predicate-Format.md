@@ -1,6 +1,6 @@
 Font Predicates are used in the `font` test in the `when` part of a [[Colour Override Definition|Colour-Override-Definition-Format]]. These can be used to do more advanced checks against font resource locations rather than a simple equality check
 
-Below is an example of the `eg_text_customiser:regex` colour predicate specified as the `font` test in the `when` part. This example would match against any font in the `minecraft` namespace which has `alt` anywhere in the path
+Below is an example of the `eg_text_customiser:regex` font predicate specified as the `font` test in the `when` part. This example would match against any font in the `minecraft` namespace which has `alt` anywhere in the path
 
 ```json
 "font": {
