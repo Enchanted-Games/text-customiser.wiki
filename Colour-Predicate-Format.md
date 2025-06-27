@@ -27,7 +27,7 @@ Performs a simple equality check on a colour
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
 | `value` | A hexadecimal colour string, RGB integer list in 0-255 range, or [Named colour](https://minecraft.wiki/w/Formatting_codes#Color_codes) | `"#ff00ff"` `[255,128,0]` `"red"` |  |
-| `strict_match_named` | Boolean value (defaults to `false`) | `false` | If false, named colours are converted to hex before comparison, effectively this means `"#ffffff"` and `"white"` for example will match the same pieces of text. If true, named colours are not converted before comparison, meaning `"#ffffff"` and `"white"` will _not_ match the same pieces of text |
+| `match_named_colors` | Boolean value (defaults to `true`) | `true` | If true, named colours are converted to hex before comparison. This means `"#ffffff"` and `"white"`, for example, will match the same pieces of text. If false, named colours are not converted before comparison, meaning `"#ffffff"` and `"white"` will _not_ match the same pieces of text |
 
 ## `eg_text_customiser:sign_dye`
 Matches specifically against text on a sign. All fields are optional, any omitted fields will always match.
