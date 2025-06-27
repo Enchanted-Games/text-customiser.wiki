@@ -20,7 +20,7 @@ Replaces all white text using the `minecraft:default` font with a red colour. Do
 ![White to red text override](https://github.com/user-attachments/assets/e217c292-f2a7-48d8-90b2-fe26e82c1103)
 
 ### Custom splash text
-Replaces the yellow splash text with a pink colour. Also changes the command selection as they use the same colour
+Replaces the yellow splash text with a pink colour. Also changes the command selection as they are both the same colour
 ```json
 {
   "when": {
