@@ -30,4 +30,4 @@ After enabling this option, it's recommended to reload the resourcepacks to make
 ### Other useful tips
 I recommend installing the following mods while developing resourcepacks for this mod. While these are not necessary for the mod to function, they will help speed up pack development.
 - [Debug Keys Anywhere](https://modrinth.com/mod/f3-t-everywhere) - Lets you use F3 + T while in menu screens, makes it much easier to see your changes in-game
-- [Codecium](https://modrinth.com/mod/codecium) - Makes codec error messages much more readable, makes it easier to track down any errors that may occur while making colour override definitions
+- [Codecium](https://modrinth.com/mod/codecium) - Makes codec error messages much more readable, makes it easier to track down any errors that may occur while making colour overrides
