@@ -37,9 +37,9 @@ This predicate type will never match if used in `shadow_color`. It is technicall
 ### JSON Format
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
-| `dye` | A [dye colour name](https://minecraft.wiki/w/Dye#Color_values) | `"brown"` `"red"` |  |
-| `glowing` | Boolean value | `true` | If true, matches if the sign is glowing with a glow ink sac applied. If false, matches if the sign is not glowing |
-| `is_glowing_outline` | Boolean value | `true` | If true, matches only the text outline if the sign is glowing. If false, matches the inner non-outline part of text |
+| `dye` | A [dye colour name](https://minecraft.wiki/w/Dye#Color_values) | `"brown"` `"red"` | If this field is omitted, the predicate will match against any dye colour |
+| `glowing` | Boolean value (defaults to `false`) | `true` | If true, matches if the sign is glowing with a glow ink sac applied. If false, matches if the sign is not glowing |
+| `is_glowing_outline` | Boolean value (defaults to `false`) | `true` | If true, matches only the text outline if the sign is glowing. If false, matches the inner non-outline part of text |
 
 ## `eg_text_customiser:range`
 Matches against a range of colours.
