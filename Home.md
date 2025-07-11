@@ -1,4 +1,4 @@
-Welcome to the Text Customiser wiki! 
+# Welcome to the Text Customiser wiki! 
 
 Text Customiser is a Minecraft mod that allows you to customise the colour of text based on various properties such as colour, boldness, font, etc using resourcepacks.
 
