@@ -7,6 +7,8 @@
 ## [Examples](https://github.com/Enchanted-Games/text-customiser/wiki/Examples)
 - [Colour Override Definition Examples](https://github.com/Enchanted-Games/text-customiser/wiki/Examples#colour-override-definition-examples)
 
+## [[Packs using Text Customiser]]
+
 ## [Colour Override Definition Format](https://github.com/Enchanted-Games/text-customiser/wiki/Colour-Override-Definition-Format)
 - [`when` part](https://github.com/Enchanted-Games/text-customiser/wiki/Colour-Override-Definition-Format#when-part)
 - [`replace_with` part](https://github.com/Enchanted-Games/text-customiser/wiki/Colour-Override-Definition-Format#replace_with-part)
