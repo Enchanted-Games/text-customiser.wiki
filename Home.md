@@ -8,6 +8,9 @@ Colour Override Definitions are the main way you will use this mod, read more on
 ## Examples
 See the [[Examples]] page for some quick copy+paste examples to use as a base
 
+## Packs using Text Customiser
+See [[Packs using Text Customiser]] for some packs that use Text Customiser, which you can use as reference
+
 ## Debug tools
 To help with finding specific text colours, this mod adds a config option that logs the properties of all pieces of text the mod sees to the game output log. It will also say which colour override it was matched to (if any). Note that this is disabled on the next game launch to avoid accidental log spam in the background
 
