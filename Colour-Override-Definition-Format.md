@@ -39,6 +39,7 @@ The following tests can be specified in the `when` part
 | `obfuscated` | Boolean value | `true` | Matches only obfuscated text if true or only non-obfuscated text if false |
 | `font` | Resource location of a font, or [[Font predicate\|Font-Predicate-Format]] | `"default"` `"minecraft:illageralt"` | Just like in other places of the game, omitting the namespace will default to `minecraft`. Can optionally be a list containing multiple definitions of the format |
 | `decoration_type` | A decoration type, any of `none`, `underline`, `strikethrough` | `"underline"` | Matches against specific text decorations. For example, `"none"` matches against regular text, or `"underline"` matches against the line below underlined text. Can optionally be a list containing multiple definitions of the format |
+| `charatcer` | A [[Character predicate\|Character-Predicate-Format]] | `abcd` `{"type": "eg_text_customiser:simple", "chars": "1234"}` | ⚠️ **Only available in Text Customiser 1.1.0 or higher!**. Can optionally be a list containing multiple definitions of the format |
 
 # `replace_with` part
 As you may have guessed already, the `replace_with` part contains the replacement text colours. All replacements are optional, not specifying at least one would be a bit pointless but technically is allowed
