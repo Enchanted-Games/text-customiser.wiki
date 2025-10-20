@@ -23,7 +23,7 @@ Character Predicates are defined with a `type` field, alongside additional field
 
 ---
 
-# Font Predicate Types
+# Character Predicate Types
 Below are all the currently supported character predicate types
 
 ## `eg_text_customiser:simple`
