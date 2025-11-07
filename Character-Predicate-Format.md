@@ -33,3 +33,11 @@ Checks against a string of characters
 |  Additional Fields  |  Format  |  Examples  |  Notes  |
 |---|---|---|---|
 | `chars` | String of characters to test for | `😃😄😁` `abcdefg` `\uD83D\uDE03` | This is parsed as a list of _seperate_ characters. Specifying a full word here will not check for that word specifically, rather the individual characters which make up that word |
+
+## `eg_text_customiser:not`
+Checks against a string of characters, only matches if the current character is _not_ in this list of characters
+
+### JSON Format
+|  Additional Fields  |  Format  |  Examples  |  Notes  |
+|---|---|---|---|
+| `chars` | String of characters to test for | `😃😄😁` `abcdefg` `\uD83D\uDE03` | This is parsed as a list of _seperate_ characters. Specifying a full word here will not check for that word specifically, rather the individual characters which make up that word |
