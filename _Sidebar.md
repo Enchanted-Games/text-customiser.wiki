@@ -27,3 +27,8 @@
 - [Font Predicate Types](https://github.com/Enchanted-Games/text-customiser/wiki/Font-Predicate-Format#font-predicate-types)
    - [`eg_text_customiser:simple`](https://github.com/Enchanted-Games/text-customiser/wiki/Font-Predicate-Format#eg_text_customisersimple)
    - [`eg_text_customiser:regex`](https://github.com/Enchanted-Games/text-customiser/wiki/Font-Predicate-Format#eg_text_customiserregex)
+
+### [Character Predicate Format](https://github.com/Enchanted-Games/text-customiser/wiki/Character-Predicate-Format)
+- [JSON Format](https://github.com/Enchanted-Games/text-customiser/wiki/Character-Predicate-Format#json-format)
+   - [`eg_text_customiser:simple`](https://github.com/Enchanted-Games/text-customiser/wiki/Character-Predicate-Format#eg_text_customisersimple)
+   - [`eg_text_customiser:not`](https://github.com/Enchanted-Games/text-customiser/wiki/Character-Predicate-Format#eg_text_customisernot)
